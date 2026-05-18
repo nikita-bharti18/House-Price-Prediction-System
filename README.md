@@ -47,6 +47,7 @@ HousePricePrediction/
 └── static/
     └── style.css
 ```
+
 ## 📊 Dataset Used
 
 The dataset contains:
@@ -66,7 +67,9 @@ The dataset contains:
 
 ---
 
+
 ## ⚙️ Installation & Setup
+
 
 ### 1️⃣ Clone Repository
 
